@@ -28,14 +28,14 @@ Updated At: Sun 10/11/26 00:49:04
 
 <picture>
   <source
-    srcset="demo-dark.png](https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Task%20Tracker%20CLI%20Task%20Structure%20Dark%20Theme.jpg"
+    srcset="https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Task%20Tracker%20CLI%20Task%20Structure%20Dark%20Theme.jpg"
     media="(prefers-color-scheme: dark)"
   />
   <source
-    srcset=".github/demo-light.png"
+    srcset="https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Task%20Tracker%20CLI%20Task%20Structure%20Bright%20Theme.jpg"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
-  <img src=".github/demo-light.png" />
+  <img src="https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Task%20Tracker%20CLI%20Task%20Structure%20Bright%20Theme.jpg" />
 </picture>
 
 
