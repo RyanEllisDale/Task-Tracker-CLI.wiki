@@ -1,4 +1,5 @@
 * [Home](https://github.com/RyanEllisDale/Tasks/wiki)
 * [Installation](https://github.com/RyanEllisDale/Tasks/wiki/Installation)
 * [Usage](https://github.com/RyanEllisDale/Tasks/wiki/Usage)
+  * [Default Behaviour](https://github.com/RyanEllisDale/Tasks/wiki/Usage#Default-Behaviour)
 * [Attribution](https://github.com/RyanEllisDale/Tasks/wiki/Attribution)
