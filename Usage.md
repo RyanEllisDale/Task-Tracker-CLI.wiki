@@ -25,7 +25,14 @@ Updated At: Sun 10/11/26 00:49:04
 ``` 
 0 : hello task tracker cli! : Todo : Wed 09/30/26 17:04:03 : Sun 10/11/26 00:49:04
  ```
-<img src="https://media.geeksforgeeks.org/wp-content/uploads/20230501155143/Git-Tutorial.webp" alt="Sample Image" width="100%" height="300">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/Task Tracker CLI Task Structure Dark Theme.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/Task Tracker CLI Task Structure Bright Theme.jpg">
+</picture>
+
+
+
 
 ## Commands : 
 
