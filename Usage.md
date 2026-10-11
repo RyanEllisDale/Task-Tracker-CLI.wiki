@@ -44,7 +44,7 @@ Updated At: Sun 10/11/26 00:49:04
 When executing the Task Tracker CLI program without any commands or arguments in your terminal it will default to the standard [Listing Command](#Listing-Tasks) without any status specifications. This is to make it convenient to see your total list of tasks at any given time. Running the program without any commands is just a shortcut for the full command "tasks list".
 
 <pre>
-PS C:\Users\Local_User> tasks 🚩<b><-- DEFAULT INPUT<b> 🚩
+PS C:\Users\Local_User> tasks <mark><b> <-- DEFAULT INPUT </b></mark>
 0 : hello world! : Todo : Sun 10/11/26 02:04:06 : Sun 10/11/26 02:04:06
 1 : hello task tracker cli! : Todo : Sun 10/11/26 02:04:15 : Sun 10/11/26 02:04:15
 2 : hello wiki reader! : Todo : Sun 10/11/26 02:04:24 : Sun 10/11/26 02:04:24
@@ -64,24 +64,27 @@ PS C:\Users\Local_User>
 
 ### Adding Tasks
 
-${\color{blue}Viable}$ ${\color{blue}Command}$ ${\color{blue}Names: }$ ${\color{blue}add, +}$
+${\color{blue}Viable}$ ${\color{blue}Command}$ ${\color{blue}Names: }$ ${\color{blue}add, create, +}$
 
 **Syntax :**
 <pre>
 Tasks <mark> add </mark> &lt;Task Title&gt;(REQUIRED) &lt;Task Status&gt;(OPTIONAL)
 </pre>
 
-
 <details>
 <summary>Examples</summary>
 
-* <pre>PS C:\Users\Local_User> Tasks <mark> add </mark> "Hello Task Tracker CLI!" In-Progress</pre>
-* <pre>PS C:\Users\Local_User> Tasks <mark> + </mark> "Hello Task Tracker CLI!" In-Progress</pre>
+* <pre>PS C:\Users\Local_User> Tasks <mark> add </mark> HelloTasks!</pre>
+* <pre>PS C:\Users\Local_User> Tasks <mark> create </mark> HelloTasks! Todo</pre>
+* <pre>PS C:\Users\Local_User> Tasks <mark> add </mark> <mark> "Hello Task Tracker CLI!" </mark> In-Progress</pre>
+* <pre>PS C:\Users\Local_User> Tasks <mark> + </mark> "Hello Task Tracker CLI!" Completed</pre>
 </details>
 
+Task Title (REQUIRED):
+When adding a new task the only required input is a title for the task, the program will generate the rest of the task's structure (ID, Creation, Updating, and Status) automatically. The title is a simple string and can be inputted without "" if there are no spaces within the title, if spaces are required then wrap the title in "". 
 
-
-
+Task Status (OPTIONAL):
+When adding a new task you can optionally specify what status / progress you want the task to start with, if no status is provided the task will default to the "To-Do" status. To mark a task's status during creation specify what status you want it to have after the given task title. The available status' are : "todo", "in-progress", and "completed".
 
 ### Deleting Tasks
 ### Clearing Tasks
