@@ -1,4 +1,4 @@
-## Task Structure :
+## Task Structure
 
 Tasks are made up of 5 parts, an ID / Index, a Title, a Status, a Creation Date, and a last Updated Date.<br>
 When using commands with tasks you can specify a specific task via it's ID or Title.<br>
@@ -39,18 +39,43 @@ Updated At: Sun 10/11/26 00:49:04
 > **Status :**
 > The current available status' are : "Todo" | "In-Progress" | "Completed"
 
+## Default Behaviour
+
+When executing the Task Tracker CLI program without any commands or arguments in your terminal it will default to the standard [Listing Command](#Listing-Tasks) without any status specifications. This is to make it convenient to see your total list of tasks at any given time. Running the program without any commands is just a shortcut for the full command "tasks list".
+
+<pre>
+PS C:\Users\Local_User> tasks 🚩<b><-- DEFAULT INPUT<b> 🚩
+0 : hello world! : Todo : Sun 10/11/26 02:04:06 : Sun 10/11/26 02:04:06
+1 : hello task tracker cli! : Todo : Sun 10/11/26 02:04:15 : Sun 10/11/26 02:04:15
+2 : hello wiki reader! : Todo : Sun 10/11/26 02:04:24 : Sun 10/11/26 02:04:24
+PS C:\Users\Local_User>
+</pre>
+
+## Command Lookup
+
+* [Adding Tasks](#Adding-Tasks)
+* [Deleting Tasks](#Deleting-Tasks)
+* [Clearing Tasks](#Clearing-Tasks)
+* [Listing Tasks](#Listing-Tasks)
+* [Printing Tasks](#Printing-Tasks)
+* [Marking Tasks](#Marking-Tasks)
+* [Renaming Tasks](#Renaming-Tasks)
+* [Sorting Tasks](#Sorting-Tasks)
+
+### Adding Tasks
 
 
 
-## Commands : 
 
-* Adding Tasks
-* Deleting Tasks
-* Clearing Tasks
-* Listing Tasks
-* Printing Tasks
-* Marking Tasks
-* Renaming Tasks
-* Sorting Tasks
+### Deleting Tasks
+### Clearing Tasks
+### Listing Tasks
+### Printing Tasks
+### Marking Tasks
+### Renaming Tasks
+### Sorting Tasks
+
+
+
 
 
