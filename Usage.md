@@ -263,7 +263,7 @@ The sort function will sort tasks by their status, pushing the todo tasks to the
 
 <picture>
   <source
-    srcset="https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Tasks%20Title%Dark%20Theme.jpg"
+    srcset="https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Tasks%20Title%20Dark%20Theme.jpg"
     media="(prefers-color-scheme: dark)"
   />
   <source
