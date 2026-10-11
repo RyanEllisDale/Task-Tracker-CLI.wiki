@@ -258,3 +258,4 @@ Tasks <mark> sort </mark>
 
 The sort function will sort tasks by their status, pushing the todo tasks to the top and the completed tasks to the bottom. There are currently no configurations / arguments for this command. 
 
+# The End
