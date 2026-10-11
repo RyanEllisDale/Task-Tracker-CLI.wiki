@@ -80,10 +80,10 @@ Tasks <mark> add </mark> &lt;Task Title&gt;(REQUIRED) &lt;Task Status&gt;(OPTION
 * <pre>PS C:\Users\Local_User> Tasks <mark> + </mark> "Hello Task Tracker CLI!" Completed</pre>
 </details>
 
-Task Title (REQUIRED):
+**__Task Title (REQUIRED):__**<br>
 When adding a new task the only required input is a title for the task, the program will generate the rest of the task's structure (ID, Creation, Updating, and Status) automatically. The title is a simple string and can be inputted without "" if there are no spaces within the title, if spaces are required then wrap the title in "". 
 
-Task Status (OPTIONAL):
+**__Task Status (OPTIONAL):__**<br>
 When adding a new task you can optionally specify what status / progress you want the task to start with, if no status is provided the task will default to the "To-Do" status. To mark a task's status during creation specify what status you want it to have after the given task title. The available status' are : "todo", "in-progress", and "completed".
 
 ### Deleting Tasks
