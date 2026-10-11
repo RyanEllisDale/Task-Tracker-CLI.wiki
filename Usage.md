@@ -64,6 +64,22 @@ PS C:\Users\Local_User>
 
 ### Adding Tasks
 
+${\color{blue}Viable}$ ${\color{blue}Command}$ ${\color{blue}Names: }$ ${\color{blue}add, +}$
+
+**Syntax :**
+<pre>
+Tasks <mark> add </mark> &lt;Task Title&gt;(REQUIRED) &lt;Task Status&gt;(OPTIONAL)
+</pre>
+
+
+<details>
+<summary>Examples</summary>
+
+* <pre>PS C:\Users\Local_User> Tasks <mark> add </mark> "Hello Task Tracker CLI!" In-Progress</pre>
+* <pre>PS C:\Users\Local_User> Tasks <mark> + </mark> "Hello Task Tracker CLI!" In-Progress</pre>
+</details>
+
+
 
 
 
