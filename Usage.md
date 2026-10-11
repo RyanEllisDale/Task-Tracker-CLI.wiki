@@ -26,8 +26,18 @@ Updated At: Sun 10/11/26 00:49:04
 0 : hello task tracker cli! : Todo : Wed 09/30/26 17:04:03 : Sun 10/11/26 00:49:04
  ```
 
-![Demo-Light](https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Task%20Tracker%20CLI%20Task%20Structure%Bright%20Theme.jpg#gh-light-mode-only)
-![Demo-Dark](https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Task%20Tracker%20CLI%20Task%20Structure%20Dark%20Theme.jpg#gh-dark-mode-only)
+<picture>
+  <source
+    srcset="demo-dark.png](https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Task%20Tracker%20CLI%20Task%20Structure%20Dark%20Theme.jpg"
+    media="(prefers-color-scheme: dark)"
+  />
+  <source
+    srcset=".github/demo-light.png"
+    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+  />
+  <img src=".github/demo-light.png" />
+</picture>
+
 
 
 
