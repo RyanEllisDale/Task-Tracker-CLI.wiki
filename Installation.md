@@ -29,18 +29,38 @@ When using the application the first argument is always the .exe name so change 
 
 Once you have a .exe in a folder of your choosing you must add that folder to your system's PATH environment variables so that your system knows where to search when trying to execute the the program. 
 
+To edit the PATH environment : 
+
 Control Panel » System and Security » System » Advanced System Settings » Environment Variables.
 
-To edit the PATH environment : 
-* Open the Control Panel
-* Select System and Security and then navigate to the System section
-* This will open the About System page in Settings, from here select "Advanced System Settings"
-* This will open a System Properties menu, make sure you are in the Advanced tab and select "Environment Variables"
-* Under System Variables locate and edit "Path"
-* Add the folder where the .exe is stored into your Path Environment Variable then click Ok
+### 1 : Open the Control Panel<br>
+![Control Panel](https://github.com/RyanEllisDale/Task-Tracker-CLI/blob/main/Docs/Task%20Tracker%20Path%20Tutorial%201.jpg)<br>
 
+### 2 : Select System and Security and then navigate to the System section<br>
+![System Security](https://github.com/RyanEllisDale/Task-Tracker-CLI/blob/main/Docs/Task%20Tracker%20Path%20Tutorial%202.jpg)<br>
 
+### 3 : This will open the About System page in Settings, from here select "Advanced System Settings"<br>
+![About System](https://github.com/RyanEllisDale/Task-Tracker-CLI/blob/main/Docs/Task%20Tracker%20Path%20Tutorial%203.jpg)<br>
 
+### 4 : This will open a System Properties menu, make sure you are in the Advanced tab and select "Environment Variables"<br>
+![System Properties](https://github.com/RyanEllisDale/Task-Tracker-CLI/blob/main/Docs/Task%20Tracker%20Path%20Tutorial%204.jpg)<br>
 
+### 5 : Under System Variables locate and edit "Path"<br>
+![Environment Variables](https://github.com/RyanEllisDale/Task-Tracker-CLI/blob/main/Docs/Task%20Tracker%20Path%20Tutorial%205.jpg)<br>
 
+### 6 : Add the folder where the .exe is stored into your Path Environment Variable then click Ok<br>
+![Adding Folder](https://github.com/RyanEllisDale/Task-Tracker-CLI/blob/main/Docs/Task%20Tracker%20Path%20Tutorial%206.jpg)<br>
 
+## Testing 
+
+At this point once you have the .exe and have linked it to your PATH environment, you should be able to call the program from anywhere on your machine, to test this open up the windows terminal and test the program out. It's recommended you use the simple "hello" command for this test.
+
+<pre>
+PS C:\Users\Local_User> <mark> tasks hello </mark>
+Welcome to your Task Tracker !
+</pre>
+
+And with that it's installed, enjoy using the Task Tracker CLI !
+Hopefully all of it works ! 
+
+## End
