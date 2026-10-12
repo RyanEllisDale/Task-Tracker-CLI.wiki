@@ -62,5 +62,3 @@ Welcome to your Task Tracker !
 
 And with that it's installed, enjoy using the Task Tracker CLI !
 Hopefully all of it works ! 
-
-## End
