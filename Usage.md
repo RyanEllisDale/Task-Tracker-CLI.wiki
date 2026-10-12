@@ -271,19 +271,3 @@ Tasks <mark> sort </mark>
 
 The sort function will sort tasks by their status, pushing the todo tasks to the top and the completed tasks to the bottom. There are currently no configurations / arguments for this command. 
 
-# The End
-
-
-<picture>
-  <source
-    srcset="https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Tasks%20Title%20Dark%20Theme.jpg"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Tasks%20Title%20Bright%20Theme.jpg"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img src="https://github.com/RyanEllisDale/Tasks/blob/main/Docs/Tasks%20Title%20Bright%20Theme.jpg" />
-</picture>
-
-
